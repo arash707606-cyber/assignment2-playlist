@@ -1,0 +1,35 @@
+PASS Artist active
+PASS Same artist
+PASS Duration
+PASS Like
+PASS Like rate
+PASS Add
+PASS Total seconds
+PASS Move up
+PASS Play all
+PASS Most played
+PASS Remove
+PASS Minimum year
+PASS Maximum year
+PASS Maximum duration
+PASS Minimum duration
+PASS No plays
+PASS Like limit
+PASS Full playlist
+PASS Empty most played
+PASS Invalid artist
+PASS Unknown year
+PASS Invalid song
+PASS Invalid capacity low
+PASS Invalid capacity high
+PASS Invalid playlist name
+PASS Null song
+PASS Duplicate song
+PASS Invalid index
+PASS Copy contents
+PASS Array copy
+PASS Shared song
+PASS First on tie
+
+Passed: 32
+Failed: 0
